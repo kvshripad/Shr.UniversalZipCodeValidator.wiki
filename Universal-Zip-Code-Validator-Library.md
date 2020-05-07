@@ -47,7 +47,7 @@ This flexibility in design also paves way for any kind of entity validations to 
 Please find the sequence diagram depicting object interactions when client requests validation of a US zip code. In case of any other country zip validations, the instance of zip code validator class will differ.
  
 The client application only sees the UniversalZipCodeValidator class which has a static method called Validate. All further object interactions are internal to the library and are not exposed to the outside world.
- 
+
 4.	UML Class Diagram
 Below is the detailed class diagram describing the component internal interfaces and classes and their relationships.
  
