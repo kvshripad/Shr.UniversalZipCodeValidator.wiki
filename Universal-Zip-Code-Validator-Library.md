@@ -18,7 +18,7 @@ Contents
  
 1.	Introduction
 
-The validation of the country zip codes from user interfaces is a common problem scenario for multiple applications. Since Enterprise Commerce applications have global audience from most of the countries where Microsoft does business, there is a need to have a common place which applications can rely on for zip validations and not replicate this logic all over.
+The validation of the country zip codes from user interfaces is a common problem scenario for multiple applications. Since Enterprise applications have global audience from most of the countries where they do business, there is a need to have a common place which applications can rely on for zip validations and not replicate this logic all over.
 
 2.	Technical Design & Benefits
 
